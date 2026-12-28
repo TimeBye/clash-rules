@@ -1,4 +1,5 @@
 payload:
+  "*.choerodon.com.cn": "124.70.144.54"
   # 瑞安
   "*.shuion.com.cn": "47.117.1.123"
   # 同方威视
